@@ -1,0 +1,11 @@
+{
+  "name": "sanctuary-connect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sanctuary Connect: student-led peer-support booking site for BNCHS (Maka-Diyos)",
+  "scripts": {
+    "dev": "node dev-server.js",
+    "start": "node dev-server.js"
+  },
+  "engines": { "node": ">=18" }
+}

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sanctuary Connect · BNCHS Peer Support</title>
+  <meta name="description" content="A safe, anonymous place for BNCHS learners to find peer support. Talk to a trained student volunteer, or reach the Guidance Counselor." />
+  <meta name="theme-color" content="#1F2A44" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F2A44'/%3E%3Cpath d='M32 14c6 8 12 13 12 21a12 12 0 0 1-24 0c0-8 6-13 12-21z' fill='%23E7B75B'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#app">Skip to content</a>
+
+  <div class="helpbar" role="note">
+    <span>In danger or need help right now?</span>
+    <a href="#" data-action="hotlines">See emergency hotlines</a>
+  </div>
+
+  <header class="nav">
+    <a class="brand" href="/" data-action="home" aria-label="Sanctuary Connect home">
+      <svg viewBox="0 0 64 64" width="34" height="34" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#1F2A44"/><path d="M32 13c6.5 8.5 12.5 13.500 12.500 21.500a12.500 12.500 0 0 1-25 0C19.500 26.500 25.500 21.500 32 13z" fill="#E7B75B"/><path d="M32 29c3 4 6 6.500 6 10.500a6 6 0 0 1-12 0c0-4 3-6.500 6-10.500z" fill="#FFF3D6"/></svg>
+      <span>Sanctuary <em>Connect</em></span>
+    </a>
+    <nav>
+      <a href="#" data-action="feedback">Rate a session</a>
+      <a href="#how" data-action="how">How it works</a>
+      <button class="btn btn-sm" data-action="start">Get support</button>
+    </nav>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer">
+    <div>
+      <strong>Sanctuary Connect</strong> · A student-led peer-support project under <em>Maka-Diyos</em><br />
+      Bayugan National Comprehensive High School · Department of Education · Caraga Region
+    </div>
+    <p>Student volunteers offer peer support only. They are not counselors. Serious concerns are always referred to the Guidance Counselor. Protected under RA 10627, DO 40 s. 2012 and RA 12080.</p>
+  </footer>
+
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
